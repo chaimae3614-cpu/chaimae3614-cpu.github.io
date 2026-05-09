@@ -4,19 +4,142 @@
   <meta charset="UTF-8">
   <title>Mon CV</title>
   <link rel="stylesheet" href="style.css">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+  
+    <script src="https://code.jquery.com/jquery-3.6.0.min.js"></script>
+    
+    <script src="https://unpkg.com/react@18/umd/react.development.js"></script>
+    <script src="https://unpkg.com/react-dom@18/umd/react-dom.development.js"></script>
+    
+    <script src="https://unpkg.com/@babel/standalone/babel.min.js"></script>
+    
+    <script type="text/babel" src="script.js"></script>
+
 </head>
 <body>
 
-  <header>
-    <h1>OUAKRIM Chaimae</h1>
-    <p>Étudiant en informatique</p>
-  </header>
+ 
 
-  <section id="about">
-    <h2>À propos</h2>
-    <p>Petite description...</p>
-  </section>
+  
+  <header class="header">
 
-  <script src="script.js"></script>
+     <nav class="navbar">
+    <div class="logo">MonCV</div>
+    <ul class="nav-links">
+        <li><a href="#about">À propos</a></li>
+        <li><a href="#skills">Compétences</a></li>
+        <li><a href="#formation">Formation</a></li>
+        <li><a href="#projects">Projets</a></li>
+        <li><a href="#contact">Contact</a></li>
+    </ul>
+</nav>
+
+   
+    
+    <img src="profile.png" alt="photo" class="profile-img">
+
+    
+
+    <div class="contact">
+      <h1>Chaimae Ouakrim</h1>
+     <p><i class="fas fa-envelope"></i> c.ouakrim3614@uca.ac.ma</p>
+    <p><i class="fab fa-github"></i> 
+    <a href="https://github.com/chaimae3614-cpu">chaimae3614-cpu</a></p>
+    </div>
+
+  </div>
+ 
+</header>
+
+<section id="about" class="section">
+    <div class="container">
+        <div class="about-card">
+            <h2><i class="fas fa-user"></i> À propos de moi</h2>
+            <p>
+                Je suis étudiante en deuxième année de licence en informatique, avec des compétences de base en développement web et en algorithmique.
+                 J’ai déjà réalisé plusieurs travaux pratiques qui m’ont permis de renforcer ma logique de programmation et ma maîtrise des concepts fondamentaux.
+                  Actuellement, je m’intéresse au développement front-end avec des technologies modernes comme React. Mon objectif est de devenir développeuse Full-Stack et de concevoir des applications performantes et innovantes.
+
+            </p>
+        </div>
+    </div>
+</section>
+<section id="skills" class="section">
+    <div class="container">
+        <div class="skills-card">
+            <h2><i class="fas fa-code"></i> Mes Compétences</h2>
+            
+            <div class="skill">
+                <span>HTML/CSS</span>
+                <div class="progress-bar">
+                    <div class="progress" data-width="90%"></div>
+                </div>
+            </div>
+
+            <div class="skill">
+                <span>JavaScript</span>
+                <div class="progress-bar">
+                    <div class="progress" data-width="75%"></div>
+                </div>
+            </div>
+
+            <div class="skill">
+                <span>ReactJS</span>
+                <div class="progress-bar">
+                    <div class="progress" data-width="60%"></div>
+                </div>
+            </div>
+        </div>
+    </div>
+</section>
+<section id="formation" class="section">
+    <div class="container">
+        <h2><i class="fas fa-graduation-cap"></i> Ma Formation</h2>
+        
+        <div class="accordion">
+            <div class="accordion-item">
+                <div class="accordion-header">Licence L2 en Informatique </div>
+                <div class="accordion-content">
+                    <p>Université Cadi Ayyad - Faculté des Sciences Semlalia, Marrakech.</p>
+                    
+                </div>
+            </div>
+
+            <div class="accordion-item">
+                <div class="accordion-header">Baccalauréat Sciences Physique (2024)</div>
+                <div class="accordion-content">
+                    <p>Lycée Tariq ben ziyad.</p>
+                    <p>Mention :Bien.</p>
+                </div>
+            </div>
+        </div>
+    </div>
+</section>
+<section id="projects">
+    <h2>Mes Projets</h2>
+    <div id="react-projects-root"></div>
+</section>
+<section id="contact" class="section">
+    <div class="container">
+        <div class="contact-card">
+            <h2><i class="fas fa-paper-plane"></i> Contactez-moi</h2>
+            <form id="contactForm">
+                <div class="form-group">
+                    <input type="text" id="name" placeholder="Votre Nom" class="form-control" required>
+                </div>
+                <div class="form-group">
+                    <input type="email" id="email" placeholder="Votre Email" class="form-control" required>
+                </div>
+                <div class="form-group">
+                    <textarea id="message" placeholder="Votre Message" class="form-control" rows="5" required></textarea>
+                </div>
+                <button type="submit" class="btn-submit">Envoyer le message</button>
+            </form>
+            <p id="msg-status" style="display:none; margin-top:15px; font-weight:bold;"></p>
+        </div>
+    </div>
+</section>
+
+  
 </body>
 </html>
